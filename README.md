@@ -1,4 +1,4 @@
-<h1 align="center">Collins, here chukwumalume collins</h1>
+<h1 align="center">Collins, here </h1>
 <h3 align="center">interested in Learning and Growth/ -currently building for fun/</h3>
 
 - 📫 How to reach me **collinchukss@gmail.com**
