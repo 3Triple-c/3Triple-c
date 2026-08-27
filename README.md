@@ -1,7 +1,7 @@
 <h1 align="center">Collins, here </h1>
 <h3 align="center">interested in Learning and Growth/ -currently building for fun/</h3>
 
-- 📫 How to reach me **collinchukss@gmail.com**
+- 📫 How to reach me **reachtocollins@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
